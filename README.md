@@ -17,7 +17,7 @@ They can be used out of the box in Lab on Demand or - by adjusting variables - i
 # Quick Start with Lab on Demand
 For NetApp internal, partner, and customer use - ready to go in less than 15 minutes
 1. Please use one the early adopter virtual hands-on lab (log in with your NetApp support account):
-   - https://labondemand.netapp.com/lab/eapontap9161 (ONTAP 9.16.1)
+   - https://labondemand.netapp.com/lab/eapontap9161 (ONTAP 9.16.1 - Verified working up to ONTAP 9.18.1)
    - https://labondemand.netapp.com/lab/eapontap9141 (ONTAP 9.14.1)
    - https://labondemand.netapp.com/lab/eapontap9131 (ONTAP 9.13.1)
 2. Log into the Linux host (e.g. "centos1" or "RHEL1") and clone this repository:
